@@ -67,7 +67,7 @@ export default function Files() {
             className="w-9 h-9 rounded-full object-cover ring-2 ring-blue-500"
             onError={e => e.target.style.display = 'none'}
           />
-          <span className="text-lg font-bold text-gray-800">Melisa</span>
+          <span className="text-lg font-bold text-gray-800">Data Enrichment</span>
           <span className="text-xs font-medium text-blue-600 bg-blue-50 border border-blue-100 px-2.5 py-0.5 rounded-full">
             Enrichment Engine
           </span>
@@ -154,7 +154,7 @@ export default function Files() {
               <Sparkles className="w-8 h-8 text-blue-400" />
             </div>
             <h3 className="text-lg font-bold text-gray-800 mb-2">No files yet</h3>
-            <p className="text-gray-400 text-sm mb-6">Upload your first file to start enriching data with Melisa.</p>
+            <p className="text-gray-400 text-sm mb-6">Upload your first file to start enriching data with Data Enrichment.</p>
             <Link
               to="/upload"
               className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-6 py-3 rounded-xl transition-colors shadow-sm"

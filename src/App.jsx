@@ -8,6 +8,11 @@ import Login from './pages/login'
 import ResetPassword from './pages/resetpassword'
 import Upload from './pages/upload'
 import Files from './pages/files'
+import SuperAdminLogin from './pages/adminlogin'
+import SuperAdminRegister from './pages/adminregister'
+import SuperAdminReset from './pages/adminreset'
+import AdminDashboard from './pages/admindashboard'
+import AdminRoute from './pages/adminprotected'
 
 function App() {
 
@@ -21,6 +26,12 @@ function App() {
 <Route path='/upload' element={<Upload/>}/>
 
 <Route path='/files' element={<Files/>} />
+<Route path='/adminlogin' element={<SuperAdminLogin/>}/>
+<Route path='/adminregister' element={<SuperAdminRegister/>}/>
+<Route path='/adminreset' element={<SuperAdminReset/>}/>
+<Route element={<AdminRoute/>}>
+<Route path='/admindashboard' element={<AdminDashboard/>}/>
+</Route>
       </Routes>
       </BrowserRouter>
     </>

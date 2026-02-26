@@ -55,16 +55,17 @@ export default function ResetPassword({ onSwitchToLogin }) {
 
       {/* ── Left panel ── */}
       <div className="hidden lg:flex flex-col justify-between w-[420px] bg-blue-600 p-10 flex-shrink-0">
-        <div className="flex items-center gap-3">
-          <img
-            src="./logo.jpg"
-            alt="Logo"
-            className="w-9 h-9 rounded-full object-cover ring-2 ring-white/30"
-            onError={e => e.target.style.display = 'none'}
-          />
-          <span className="text-white font-bold text-lg">Melisa</span>
-        </div>
-
+      <div className="flex items-center gap-3">
+  <div className="w-9 h-9 rounded-full ring-2 ring-white/30 overflow-hidden bg-white flex items-center justify-center flex-shrink-0">
+    <img
+      src="./logonew.jpeg"
+      alt="Logo"
+      className="w-full h-full object-contain"
+      onError={e => e.target.style.display = 'none'}
+    />
+  </div>
+  <span className="text-white font-bold text-lg">Data Enrichment</span>
+</div>
         <div>
           <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center mb-6">
             <KeyRound className="w-6 h-6 text-white" />
@@ -92,7 +93,7 @@ export default function ResetPassword({ onSwitchToLogin }) {
           </div>
         </div>
 
-        <p className="text-blue-200 text-xs">© 2025 Melisa. All rights reserved.</p>
+        <p className="text-blue-200 text-xs">© 2025 Data Enrichment. All rights reserved.</p>
       </div>
 
       {/* ── Right panel ── */}
@@ -102,7 +103,7 @@ export default function ResetPassword({ onSwitchToLogin }) {
           {/* Mobile logo */}
           <div className="flex justify-center mb-8 lg:hidden">
             <img
-              src="./logo.jpg"
+               src="./logonew.jpeg"
               alt="Logo"
               className="w-16 h-16 rounded-full object-cover ring-4 ring-white shadow-md"
               onError={e => e.target.style.display = 'none'}

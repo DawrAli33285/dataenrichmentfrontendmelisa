@@ -43,15 +43,17 @@ export default function Login({ onSwitchToRegister, onSwitchToReset }) {
 
       {/* ── Left panel ── */}
       <div className="hidden lg:flex flex-col justify-between w-[420px] bg-blue-600 p-10 flex-shrink-0">
-        <div className="flex items-center gap-3">
-          <img
-            src="./logo.jpg"
-            alt="Logo"
-            className="w-9 h-9 rounded-full object-cover ring-2 ring-white/30"
-            onError={e => e.target.style.display = 'none'}
-          />
-          <span className="text-white font-bold text-lg">Melisa</span>
-        </div>
+      <div className="flex items-center gap-3">
+  <div className="w-9 h-9 rounded-full ring-2 ring-white/30 overflow-hidden bg-white flex items-center justify-center flex-shrink-0">
+    <img
+      src="./logonew.jpeg"
+      alt="Logo"
+      className="w-full h-full object-contain"
+      onError={e => e.target.style.display = 'none'}
+    />
+  </div>
+  <span className="text-white font-bold text-lg">Data Enrichment</span>
+</div>
 
         <div>
           <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center mb-6">
@@ -61,7 +63,7 @@ export default function Login({ onSwitchToRegister, onSwitchToReset }) {
             Enrich your data<br />with confidence
           </h2>
           <p className="text-blue-100 text-sm leading-relaxed mb-8">
-            Verify, append, and enrich contact data instantly. Upload a file and Melisa does the rest — you pay only for results.
+            Verify, append, and enrich contact data instantly. Upload a file and Enrichment does the rest — you pay only for results.
           </p>
 
           <div className="space-y-3">
@@ -80,7 +82,7 @@ export default function Login({ onSwitchToRegister, onSwitchToReset }) {
           </div>
         </div>
 
-        <p className="text-blue-200 text-xs">© 2025 Melisa. All rights reserved.</p>
+        <p className="text-blue-200 text-xs">© 2025 Data Enrichment. All rights reserved.</p>
       </div>
 
       {/* ── Right panel ── */}
@@ -99,7 +101,7 @@ export default function Login({ onSwitchToRegister, onSwitchToReset }) {
 
           <div className="bg-white rounded-2xl shadow-sm border border-gray-200 p-8">
             <h1 className="text-2xl font-extrabold text-gray-900 mb-1">Welcome back</h1>
-            <p className="text-gray-500 text-sm mb-6">Sign in to your Melisa account</p>
+            <p className="text-gray-500 text-sm mb-6">Sign in to your Data Enrichment account</p>
 
             {/* Alerts */}
             {error && (
