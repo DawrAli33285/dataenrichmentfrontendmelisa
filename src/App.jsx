@@ -12,7 +12,7 @@ import SuperAdminLogin from './pages/adminlogin'
 import SuperAdminRegister from './pages/adminregister'
 import SuperAdminReset from './pages/adminreset'
 import AdminDashboard from './pages/admindashboard'
-import AdminRoute from './pages/adminprotected'
+import AdminRoute from "./pages/AdminRoute";
 
 function App() {
 
